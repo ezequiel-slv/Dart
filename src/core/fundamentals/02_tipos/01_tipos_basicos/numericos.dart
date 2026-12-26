@@ -1,19 +1,19 @@
 void main() {
-  int a = 6; // números inteiros
-  double b = 3.5; // números quebrados
+  int a = 6; // integers (whole numbers)
+  double b = 3.5; // decimal numbers
   double c = 1;
 
   int umTrilhao = 1_000_000_000_000;
-  // esses espaços (underscores) servem para facilitar a legibilidade
+  // underscores are digit separators that improve readability
   int telefone = 55_99_9_91135976;
 
   num x = (a * b) + c;
-  // aqui o compilador entendeu por inferência que o resultado seria um double
+  // x is declared as num, but at runtime its value is a double
 
   print('Valor de a: $a | ${a.runtimeType}');
   print('Valor de b: $b | ${b.runtimeType}');
   print('Valor de x: $x | ${x.runtimeType}');
-  print('umTrilhao: $x | ${umTrilhao.runtimeType}');
-  print('telefone: $x | ${telefone.runtimeType}');
+  print('umTrilhao: $umTrilhao | ${umTrilhao.runtimeType}');
+  print('telefone: $telefone | ${telefone.runtimeType}');
 
 }
