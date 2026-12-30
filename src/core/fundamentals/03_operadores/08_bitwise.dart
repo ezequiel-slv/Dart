@@ -9,24 +9,24 @@ void main(){
 }
 
 void opAnd(){
-  // (&) and: o resultado será 1 se o caractere binario de ambos forem iguais a 1
-  print("Operador AND (&)");
+  // (&), E bit a bit: o resultado é 1 quando ambos os bits são 1.
+  print("Operador E bit a bit (&)");
   var and = 42 & 27;
   print(42.toRadixString(2).padLeft(8, '0'));
   print(27.toRadixString(2).padLeft(8, '0'));
   print(and);
   print(and.toRadixString(2).padLeft(8, '0'));
 
-  // 42: numero para o experimento
-  // radix: números distintos (1 e 0)
-  // String(2): pega esses dois números e transformam em String
-  // padleft: adiciona valores a esquerda
-  // padleft(8, '0') padroniza a quantidade de caractere para 8, adicionando 0 caso não tenha
+  // 42 é um dos números usados neste exemplo.
+  // radix informa a base numérica; 2 significa base binária.
+  // toRadixString(2) converte o número para texto na base 2.
+  // padLeft adiciona caracteres à esquerda do texto.
+  // padLeft(8, '0') completa o texto com zeros até atingir oito caracteres.
 }
 
 void opOr(){
-  print("Operador OR (|)");
-  // (|) or: o resultado será 1 se o caractere binario de um dos numeros forem iguais a 1
+  print("Operador OU bit a bit (|)");
+  // (|), OU bit a bit: o resultado é 1 quando pelo menos um dos bits é 1.
   var or = 42 | 27;
   print(42.toRadixString(2).padLeft(8, '0'));
   print(27.toRadixString(2).padLeft(8, '0'));
@@ -35,8 +35,8 @@ void opOr(){
 }
 
 void opXor(){
-  print("Operador XOR (^)");
-  // (^) xor: o resultado será 1 se o caractere binario de ambos forem diferentes
+  print("Operador OU exclusivo (^)");
+  // (^), OU exclusivo: o resultado é 1 quando os bits são diferentes.
   var xor = 42 ^ 27;
   print(42.toRadixString(2).padLeft(8, '0'));
   print(27.toRadixString(2).padLeft(8, '0'));
@@ -45,8 +45,8 @@ void opXor(){
 }
 
 void opNot(){
-  print("Operador NOT (~)");
-  // (~) NOT: o resultado será inertido
+  print("Operador NÃO bit a bit (~)");
+  // (~), NÃO bit a bit: inverte cada bit do número.
   var not = ~42;
   print(42.toRadixString(2).padLeft(8, '0'));
   print(not);
@@ -54,8 +54,8 @@ void opNot(){
 }
 
 void opShiftRight(){
-  print("Operador SHIFT RIGHT (>>)");
-  // (>>) shift right: desloca o valor binário para a direita adicionando um zero ou mais à esquerda
+  print("Deslocamento à direita (>>)");
+  // (>>) desloca os bits para a direita e preenche à esquerda conforme a regra do operador.
   var shiftRight = 42 >> 1;
   print(42.toRadixString(2).padLeft(8, '0'));
   print(shiftRight);
@@ -63,8 +63,8 @@ void opShiftRight(){
 }
 
 void opShiftLeft(){
-  print("Operador SHIFT LEFT (<<)");
-  // (<<) shift right: desloca o valor binário para a esquerda adicionando um zero ou mais à direita
+  print("Deslocamento à esquerda (<<)");
+  // (<<) desloca os bits para a esquerda e preenche à direita com zeros.
   var shiftLeft = 42 << 1;
   print(42.toRadixString(2).padLeft(8, '0'));
   print(shiftLeft);
@@ -72,8 +72,8 @@ void opShiftLeft(){
 }
 
 void opShiftUnsigned(){
-  print("Operador SHIFT UNSIGNED (>>>)");
-  // (>>>) shift unsigned: desloca o valor binário para a direita adicionando zeros
+  print("Deslocamento sem sinal à direita (>>>)");
+  // (>>>) desloca os bits para a direita e preenche os espaços à esquerda com zeros.
   var shiftUnsigned = -42 >>> 1;
   print(42.toRadixString(2).padLeft(8, '0'));
   print(shiftUnsigned);

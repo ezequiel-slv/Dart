@@ -91,7 +91,7 @@ void switch04(){
     case > 6 || <= 8:
       print("Tá na média\n");
       break;
-    case > 8 when nota <= 10: // WHEN define quando a nota estiver entre 8 e 10
+    case > 8 when nota <= 10: // when adiciona uma condição para este caso.
       print("GOAT\n");
       break;
     default:

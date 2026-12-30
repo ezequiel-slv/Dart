@@ -3,15 +3,15 @@ void main(){
   bool falso = false;
 
   bool primeiroNumero = 'Aqui o número é maior'.length > 'Nnúmero é menor'.length;
-    /* The .length property returns the number of characters in a string
-     (technically, the number of UTF-16 code units).
-     The > operator checks whether the value on the left is greater than
-     the value on the right, and returns a bool (true or false).
+    /* A propriedade .length retorna a quantidade de unidades de código
+     de uma String (tecnicamente, unidades de código UTF-16).
+     O operador > verifica se o valor da esquerda é maior que o da direita
+     e retorna um bool (true ou false).
   */
 
 
   print('Primeiro é maior? ${primeiroNumero && (verdadeiro || falso)}');
-  // Evaluates a logical expression using the bool variables:
-  // || (OR) is true if at least one side is true
-  // && (AND) is true only if both sides are true
+  // Avalia uma expressão lógica usando as variáveis bool:
+  // || (OU) é true quando pelo menos um dos lados é true.
+  // && (E) só é true quando os dois lados são true.
   }

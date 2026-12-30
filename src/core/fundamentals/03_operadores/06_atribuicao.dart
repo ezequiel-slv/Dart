@@ -41,7 +41,7 @@ void part02(){
   print("a = ${a.toRadixString(2).padLeft(8, '0')}");
   print("b = ${b.toRadixString(2).padLeft(8, '0')}");
 
-  a &= b; // utiliza o operador AND  e atribui
+  a &= b; // utiliza o operador E bit a bit e atribui
 
   print("a &= b =  ${a.toRadixString(2).padLeft(8, '0')}\n");
 
@@ -50,7 +50,7 @@ void part02(){
   print("b = ${b.toRadixString(2).padLeft(8, '0')}");
   print("c = ${c.toRadixString(2).padLeft(8, '0')}");
 
-  b |= c; // utiliza o operador OR  e atribui
+  b |= c; // utiliza o operador OU bit a bit e atribui
 
   print("b |= c =  ${b.toRadixString(2).padLeft(8, '0')}\n");
 

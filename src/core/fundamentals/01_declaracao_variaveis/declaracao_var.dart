@@ -1,17 +1,17 @@
 void main(){
-  String name = 'Ezequiel Silva'; // stores a value of type String
+  String name = 'Ezequiel Silva'; // armazena um valor do tipo String
   print(name);
 
-  int year = 2026; // stores a value of type int
+  int year = 2026; // armazena um valor do tipo int
   print(year);
 
-  double weight = 64.6; // stores a value of type double
+  double weight = 64.6; // armazena um valor do tipo double
   print(weight);
 
-  var age = 24; // infers a type based on the variable's value
+  var age = 24; // infere o tipo com base no valor da variável
   print(age);
 
-  dynamic greeting = 'Hello World!'; // Change the value of the variable to any other, even if it is of another type
+  dynamic greeting = 'Olá, mundo!'; // Recebe outro valor, inclusive de um tipo diferente
   greeting = 30;
 
   print(greeting);
