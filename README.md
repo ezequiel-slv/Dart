@@ -1,4 +1,4 @@
-# Projeto de aprendizagem Dart
+# Curso Dart
 
 Os exemplos estão em `src/core/` e agrupados por assunto. Cada arquivo Dart é um exemplo independente quando contém uma função `main()`.
 
